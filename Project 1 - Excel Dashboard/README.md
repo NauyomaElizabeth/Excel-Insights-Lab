@@ -1,6 +1,6 @@
-#**Global Data Science Job Market & Salary Explorer**
+# **Global Data Science Job Market & Salary Explorer**
 
-1. ##**Project Overview**
+## 1. **Project Overview**
 
 The **Global Data Science Job Market & Salary Explorer** is an interactive Excel dashboard developed to analyse global data science job market trends using job posting data from January to November 2026.
 
@@ -9,7 +9,7 @@ The project explores salary distributions, job demand, geographical trends, empl
 ![Dashboard Screenshot](
 
 
-2. ##**Project Objectives**
+## 2. **Project Objectives**
 
 The project aims to:
 
@@ -21,7 +21,7 @@ The project aims to:
 
 - Compare salary benchmarks across different employment types.
 
-3. ##**Dashboard Features**
+## 3. **Dashboard Features**
 
 The dashboard provides three interactive filters:
 
@@ -47,14 +47,11 @@ Visualisations:
 
 - **Salary comparisons across employment types.**
 
-4. ##**Data Analysis**
-## 4. Data Analysis
-
 ## 4. Data Analysis
 
 The project involved the following analyses using Excel formulas and functions:
 
-###**1. Job Title Analysis**
+### 1. **Job Title Analysis**
 - Identified unique job titles and calculated job counts.
 - Used `UNIQUE()` and `COUNTIF()`.
 
@@ -62,7 +59,7 @@ The project involved the following analyses using Excel formulas and functions:
 =UNIQUE(Table1[job_title_short])
 ```
 
-###**2. Salary Analysis**
+### 2. **Salary Analysis**
 - Calculated median annual salaries by job title, excluding zero values and applying the selected country and employment type filters.
 - Used `MEDIAN()` and `FILTER()`.
 
@@ -74,7 +71,7 @@ The project involved the following analyses using Excel formulas and functions:
 (ISNUMBER(SEARCH(type,Table1[job_schedule_type])))))
 ```
 
-###**3. Country Analysis**
+### 3. **Country Analysis**
 - Calculated median annual salaries across different countries.
 - Used `MEDIAN()` and `FILTER()`.
 
@@ -86,7 +83,7 @@ The project involved the following analyses using Excel formulas and functions:
 (ISNUMBER(SEARCH(type,Table1[job_schedule_type])))))
 ```
 
-###**4. Platform Analysis**
+### 4. **Platform Analysis**
 - Analysed job posting counts across recruitment platforms using multiple criteria.
 - Used `COUNTIFS()`.
 
@@ -97,7 +94,7 @@ Table1[job_country],country,
 Table1[job_schedule_type],type)
 ```
 
-###**5. Employment Type Analysis**
+### 5. **Employment Type Analysis**
 - Calculated median annual salaries across different employment types.
 - Used `MEDIAN()` and `FILTER()`.
 
@@ -109,7 +106,7 @@ Table1[job_schedule_type],type)
 (ISNUMBER(SEARCH(D3,Table1[job_schedule_type])))))
 ```
 
-5. ##**Skills Demonstrated**
+## 5. **Skills Demonstrated**
 
 
 - **Data Preparation:** Data cleaning, structuring and validation.
