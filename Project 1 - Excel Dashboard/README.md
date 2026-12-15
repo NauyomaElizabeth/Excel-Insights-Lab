@@ -55,7 +55,7 @@ Visualisations:
 
 The project involved the following analyses using Excel formulas and functions:
 
-### 1. **Job Title Analysis**
+### 4.1 **Job Title Analysis**
 Identifies the unique job titles in the dataset, and calculates the number of job postings and median salaries for each title.
 - Formula and Functions used: `UNIQUE()` and `COUNTIF()`
 
@@ -76,7 +76,7 @@ Identifies the unique job titles in the dataset, and calculates the number of jo
 ![Job Count Analysis](Screenshots/3.%20Job%20Title%20Count%20and%20Validation%20Analysis.png)
 
 
-### 2. **Salary Analysis**
+### 4.2 **Salary Analysis**
 Calculates median annual salaries by job title, excluding zero values and applying the selected country and employment type filters.
 - Formula and Functions used: `MEDIAN()`, `FILTER()`, `SEARCH()` and `ISNUMBER()`
 
@@ -96,7 +96,7 @@ Table1[salary_year_avg],
 ![Median Salary Analysis](Screenshots/2.%20Job%20Title%20and%20Median%20Salary%20Analysis.png)
 
 
-### 3. **Country Analysis**
+### 4.3 **Country Analysis**
 Calculates median annual salaries across different countries for the selected job title and employment type.
 - Formula and Functions used: `SORT()`, `UNIQUE()`, `MEDIAN()`, `FILTER()`, `SEARCH()` and `ISNUMBER()`
 
@@ -118,7 +118,7 @@ Table1[salary_year_avg]))
 ![Country Median Salary Analysis](Screenshots/4.%20Country%20and%20Median%20Salary%20Analysis.gif)
 
 
-### 4. **Platform Analysis**
+### 4.4 **Platform Analysis**
 Analyses job posting counts across recruitment platforms based on the selected job title, country and employment type.
 - Formula and Functions used: `UNIQUE()` and `COUNTIFS()`
 
@@ -137,7 +137,7 @@ Table1[job_schedule_type],type)
 ![Job Platform Analysis](Screenshots/5.%20Job%20Platform%20Analysis.gif)
 
 
-### 5. **Employment Type Analysis**
+### 4.5 **Employment Type Analysis**
 Calculates median annual salaries across different employment types for the selected job title and country.
 - Formula and Functions used: `UNIQUE()`, `FILTER()`, `NOT()`, `ISNUMBER()`, `SEARCH()` and `MEDIAN()`
 
