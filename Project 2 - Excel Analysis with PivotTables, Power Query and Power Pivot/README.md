@@ -8,8 +8,9 @@ Using a dataset of data-related job postings from January to November 2026, the 
 
 
 #### **Project Workbooks**
-- Power Query Workbook: 
-- Power Pivot Workbook: 
+- Download Power Query Workbook here: [https://github.com/NauyomaElizabeth/Excel-Insights-Lab/raw/refs/heads/main/Project%202%20-%20Excel%20Analysis%20with%20PivotTables,%20Power%20Query%20and%20Power%20Pivot/Excel%20Analysis%20with%20Power%20Query.xlsx]
+
+- Download Power Pivot Workbook here:[https://github.com/NauyomaElizabeth/Excel-Insights-Lab/raw/refs/heads/main/Project%202%20-%20Excel%20Analysis%20with%20PivotTables,%20Power%20Query%20and%20Power%20Pivot/Excel%20Analysis%20with%20Power%20Pivot.xlsx]
 
 
 ## 2. **Project Objectives**
